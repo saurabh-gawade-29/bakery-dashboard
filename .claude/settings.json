@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(npx eslint *)",
+      "Bash(npx next *)",
+      "Bash(npx prettier *)",
+      "Bash(ls -la .eslint*)",
+      "Bash(ls -la eslint*)",
+      "Bash(cat next.config.*)",
+      "Bash(node -e \"require\\('@eslint/eslintrc'\\); console.log\\('ok'\\)\")",
+      "Bash(npm run *)",
+      "Bash(Get-ChildItem \"c:\\\\Users\\\\INY5339\\\\OneDrive - The Kroger Co\\\\Documents\\\\POC\\\\bakery-dashboard\" -Filter \".env*\" -Force)",
+      "Bash(Select-Object Name, FullName)"
+    ]
+  }
+}
